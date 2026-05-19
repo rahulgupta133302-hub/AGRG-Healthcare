@@ -17,8 +17,9 @@
   ],
   "author": "",
   "license": "MIT",
-  "dependencies": {},
-  "devDependencies": {},
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  },
   "engines": {
     "node": ">=18"
   }
