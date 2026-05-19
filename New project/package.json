@@ -1,0 +1,25 @@
+{
+  "name": "rahul-kumar-healthcare-demo",
+  "version": "1.0.0",
+  "description": "A dummy healthcare RCM and IT services website built with HTML, CSS, JavaScript, and Node.js.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js",
+    "preview": "node tools/preview-static.js"
+  },
+  "keywords": [
+    "healthcare",
+    "rcm",
+    "medical-billing",
+    "express",
+    "node"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18"
+  }
+}
